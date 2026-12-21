@@ -1,4 +1,4 @@
-# Takeshi's Tech Portfolio
+# GooBitGitKome's Tech Portfolio
 
 数理最適化（GA/LHS）のアルゴリズム研究から、自律型AI協調開発による低レイヤ・通信・フルスタックWeb/Mobileプロダクトまでをまとめた技術ポートフォリオサイトです。
 
@@ -11,21 +11,22 @@ Material for MkDocs をベースに構築されており、GitHub Pages にて�
 ### 1. 🔬 Core Foundations（自力研究・スクラッチ実装）
 アルゴリズムの理論的背景の理解に基づき、外部ライブラリに頼らずゼロから設計・実装した数理最適化技術です。
 
-- **[遺伝的アルゴリズム (Genetic Algorithm; GA) 実装 in Python](docs/Optimization/Genetic%20Algorithm%20in%20Python.md)**: 実数値GAの自作実装とベンチマーク検証
+- **[遺伝的アルゴリズム (Genetic Algorithm; GA) 実装 in Python](docs/Optimization/Genetic%20Algorithm%20in%20Python.md)**: GA の仕組みと Python でのスクラッチ実装
 - **[Latin Hypercube Sampling (LHS) の理論と有用性](docs/Optimization/Latin%20Hypercube%20Sampling%20(LHS)%20の理論と有用性.md)**: 多次元空間の均一サンプリング手法と設計空間探索
 
-### 2. ⚡ AI-Driven Products（AI協調開発プロダクト）
-要件定義・アーキテクチャ設計・実機検証を主導し、自律型AI協調によって高速に具現化したプロダクト群です。
+### 2. ⚡ Featured Projects（AI協調開発）
+要件・設計判断・検証を自分で持ち、実装を AI コーディングエージェントと分担したプロジェクトのうち、3件を専用ページで解説しています。
 
-| プロダクト | 概要 | 主な技術スタック |
+| プロジェクト | 概要 | 主な技術スタック |
 | :--- | :--- | :--- |
-| **[OutdoorCast](docs/projects/outdoor-cast.md)** | 18種アウトドア対応の気象・波浪判定 & PostGIS分析基盤・解説Web | `FastAPI` `React 18` `Capacitor` `Supabase` `Emdash CMS` |
-| **[Personal Kakeibo](docs/projects/personal-kakeibo.md)** | 3列ジャンル・日額月額予算の個人用家計簿アプリ & 公式LP | `iOS 17+` `Swift 6` `SwiftData` `CloudKit` `Swift Charts` `Emdash CMS` |
-| **[Food Store Finder](docs/projects/food-store-finder.md)** | 自前Webサイトなし飲食店の検索・連絡先収集システム | `Next.js 14` `Leaflet` `FastAPI` `uv` `OpenStreetMap` `Cloudflare Pages` |
-| **[思い出の窓 (Memory Window)](docs/projects/memory-window.md)** | 遠隔見守り・生活リズム・Realtime音声対話支援 Web/PWA | `React 18` `TypeScript` `Supabase` `OpenAI WebRTC` `Capacitor` |
-| **[MyoLink](docs/projects/myo-link.md)** | 神経筋疾患向けPRO収集・急変アラート判定ヘルスケアアプリ | `Python 3.14` `FastAPI` `React Native` `Expo Web` `Emdash CMS` |
-| **[AppAudioRouter](docs/projects/app-audio-router.md)** | macOS 14.2+ Process Tap API を活用した常駐型仮想オーディオルーター | `Swift` `SwiftUI` `CoreAudio` `vDSP` `macOS` `Emdash CMS` |
-| **[VirtualKeyboard with iPhone](docs/projects/virtual-keyboard.md)** | iPhoneのタッチ・音声をBLEでPCへ注入する上肢障害者向け入力支援 | `iOS (Swift)` `Python` `bleak (BLE)` `Accessibility` |
+| **[PocketKeys](docs/projects/pocket-keys.md)** | iPhone のタッチ・音声入力を BLE で Mac / Windows へ送る入力支援 | `Swift` `CoreBluetooth` `Rust` `Tauri` |
+| **[JoyOrbitPad](docs/projects/joy-orbit-pad.md)** | ゲームパッドでポインタ・スクロール・ショートカットを操作する macOS アプリ | `Swift` `GameController` `IOKit HID` |
+| **[ゆるねこ家計簿](docs/projects/yuruneko-kakeibo.md)** | 金額だけで記録でき、予算の概算がすぐ出る iOS 家計簿 | `Swift` `SwiftUI` `WidgetKit` |
+
+その他は [docs/projects/others.md](docs/projects/others.md) と [GitHub](https://github.com/GooBitGitKome?tab=repositories) を参照してください。
+
+### 3. 🤝 Contributions
+- **[Daylight](https://github.com/Gonsix/daylight)**（Gonsix 氏作の Obsidian コミュニティプラグイン）: カンバン機能などの PR 4件がマージ済み
 
 ---
 
@@ -89,5 +90,5 @@ tech-post-ai/
 
 ## 👤 Author
 
-**Takeshi (GooBitGitKome)**
+**GooBitGitKome**
 - GitHub: [@GooBitGitKome](https://github.com/GooBitGitKome)
