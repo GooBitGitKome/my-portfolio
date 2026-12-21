@@ -35,8 +35,7 @@ plugins:
   - search
   - awesome-pages
   - mkdocs-jupyter
-  - tags:
-      tags_file: tag_list.md 
+  - tags
   - mkdocstrings:
       handlers:
         python: {}
